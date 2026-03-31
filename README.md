@@ -1,2 +1,24 @@
 # web_Interview
 前端面试题库笔试题库，包含不限于Vue面试题，React面试题，JS面试题，HTTP面试题，工程化面试题，CSS面试题，算法面试题，大厂面试题，高频面试题
+
+### 资料在下方百度网盘链接里，自行转存下载
+
+链接: https://pan.baidu.com/s/1legJKwdJxBIC22EMvS9QRw?pwd=rmkk 提取码: rmkk
+--来自百度网盘超级会员v3的分享
+
+### 项目合集(项目不断更新中，包含java、vue、python、Android、微信小程序等项目)
+
+链接: https://pan.baidu.com/s/1nY-zhvAK0CXYcn3g7LzQnQ?pwd=id3c 提取码: id3c
+--来自百度网盘超级会员v3的分享
+
+#### 这些项目一起发你了 可以分享给你需要的同学 调试可找我 也接二次修改和项目定制、毕业设计等
+
+
+![12.jpg](imgs%2F12.jpg)
+![13.jpg](imgs%2F13.jpg)
+![14.jpg](imgs%2F14.jpg)
+![15.jpg](imgs%2F15.jpg)
+
+
+
+
